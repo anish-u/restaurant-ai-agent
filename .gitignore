@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# --- Virtual environments ---
+.venv/
+env/
+venv/
+ENV/
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- Chroma DB / Vector DB ---
+chroma_db/
+*.sqlite3
+
+# --- Logs ---
+*.log
+
+# --- Env / Secrets ---
+.env
+.env.*
+secrets.json
+
+# --- Jupyter / Scratch ---
+.ipynb_checkpoints/
+*.ipynb
+Scratches and Consoles/
+
+# --- Build & Distribution ---
+dist/
+build/
